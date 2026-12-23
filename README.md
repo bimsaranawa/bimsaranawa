@@ -2,7 +2,7 @@
 
 ## About Me
 
-🧑 Electronic and Telecommunications Engineering Undergraduate from University of Moratuwa, Sri Lanka.
+🧑 Electronic and Telecommunications Engineering Graduate from University of Moratuwa, Sri Lanka.
 
 💻 Specializing in Networking, Wireless Communication and Machine Learning.
 
